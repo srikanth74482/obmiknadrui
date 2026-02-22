@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Social Links</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    text-align:center;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+
+h2{
+    margin-top:30px;
+    color:white;
+}
+
+.box{
+    background:white;
+    width:85%;
+    max-width:400px;
+    margin:30px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+a{
+    display:block;
+    margin:15px 0;
+    padding:12px;
+    background:#4A90E2;
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+a:hover{
+    background:#357ABD;
+    transform:scale(1.05);
+}
+
+.time{
+    font-size:14px;
+    color:green;
+    margin-bottom:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>My Favorite Links</h2>
+
+<div class="box">
+
+<a href="https://www.google.com" target="_blank"
+onclick="showTime('t1')">Google</a>
+<div id="t1" class="time"></div>
+
+<a href="https://www.youtube.com" target="_blank"
+onclick="showTime('t2')">YouTube</a>
+<div id="t2" class="time"></div>
+
+<a href="https://mail.google.com" target="_blank"
+onclick="showTime('t3')">Gmail</a>
+<div id="t3" class="time"></div>
+
+</div>
+
+<script>
+function showTime(id){
+    var now = new Date();
+    document.getElementById(id).innerHTML =
+    "Opened on: " + now.toLocaleDateString() +
+    " at " + now.toLocaleTimeString();
+}
+</script>
+
+</body>
+</html>
